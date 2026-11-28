@@ -1204,7 +1204,7 @@ function ExperienceContent({ id }: { id: string }) {
             alt={experience.companyLogo.alt}
             width={180}
             height={64}
-            className="h-10 w-auto max-w-24 shrink-0 object-contain object-right"
+            className="mr-3 h-12 w-auto max-w-32 shrink-0 object-contain object-right"
           />
         )}
       </div>
@@ -1218,12 +1218,16 @@ function ExperienceContent({ id }: { id: string }) {
         <RoleChips tags={experience.tags} />
       </p>
 
-      <h3 className={heading}>Responsibilities &amp; impact</h3>
-      <ul className="mt-2 list-disc space-y-1.5 pl-5">
-        {experience.highlights.map((highlight) => (
-          <li key={highlight}>{highlight}</li>
-        ))}
-      </ul>
+      {experience.highlights.length > 0 && (
+        <>
+          <h3 className={heading}>Responsibilities &amp; impact</h3>
+          <ul className="mt-2 list-disc space-y-1.5 pl-5">
+            {experience.highlights.map((highlight) => (
+              <li key={highlight}>{highlight}</li>
+            ))}
+          </ul>
+        </>
+      )}
 
       {experience.tools && experience.tools.length > 0 && (
         <section>

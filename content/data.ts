@@ -278,6 +278,43 @@ export const experiences: Experience[] = [
       },
     ],
   },
+
+
+  {
+    id: "intern-3",
+    type: "internship",
+    role: "Data Analyst Intern",
+    org: "PT Bank Syariah Indonesia Tbk",
+    companyLogo: {
+      src: "/logos/bsi.png",
+      alt: "BSI logo",
+    },
+    industry: "Islamic Sharia Bank and Gold Bank",
+    start: "Nov 2026",
+    end: "Present",
+    highlights: [
+      "Built and maintained a daily updated offline HTML dashboard tracking team performance, handled customer portfolio, and correspondence references for SME financing.",
+      "Consolidate and validate data from bank statements, financial reports, and BI Checking into structured sheets to support financing feasibility analysis (business need and repayment capacity)."
+    ],
+    tools: [
+      "Excel",
+      "Python",
+    ],
+    tags: ["data"],
+    proofOfWork: [
+      {
+        src: "/photos/bsi/bsiwork-1.png",
+        alt: "Synthetic dashboard",
+        caption: "Dashboard monitoring for SME segment",
+      },
+    ],
+    photos: [
+      {
+        src: "/photos/bsi/bsi-1.jpeg",
+        alt: "BSI office photo",
+      },
+    ],
+  },
 ];
 
 export const aiesec: Aiesec = {

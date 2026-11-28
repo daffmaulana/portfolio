@@ -13,6 +13,7 @@ const OBJECT_SPRITES: Record<string, string> = {
   org: "aiesec",
   "intern-1": "gedung-1",
   "intern-2": "gedung-2",
+  "intern-3": "gedung-3",
   skills: "skills",
   "proj-1": "toko-1",
   "proj-2": "toko-2",
@@ -146,7 +147,7 @@ export function startGame(
   k.loadSprite("skyline", "/assets/world/skyline-far.png");
   k.loadSprite("ground-fill", "/assets/world/ground-fill.png");
   for (const name of [
-    "aiesec", "gedung-2", "skills", "toko-1", "toko-2", "toko-3","phone",
+    "aiesec", "gedung-2", "gedung-3", "skills", "toko-1", "toko-2", "toko-3","phone",
     "sedan", "suv", "lcgc", "bis", "bis-2","motor-1", "motor-2", "motor-3","bajaj", "cloud-1", "cloud-2", "cloud-3", 
   ]) {
     k.loadSprite(name, `/assets/world/${name}.png`);

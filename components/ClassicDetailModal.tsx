@@ -497,7 +497,7 @@ export default function ClassicDetailModal({ target, onClose }: Props) {
                 alt={experience.companyLogo.alt}
                 width={220}
                 height={80}
-                className="mt-1 h-10 w-auto max-w-20 shrink-0 object-contain object-right sm:max-w-32"
+                className="mt-1 mr-3 h-12 w-auto max-w-24 shrink-0 object-contain object-right sm:max-w-36"
               />
             )}
             {projectActions.length > 0 && (
